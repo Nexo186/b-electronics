@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Illustration of the Orbit wireless mouse in charcoal with an orange scroll wheel.">
+  <defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#13211d" flood-opacity="0.26"/>
+  </filter>
+  <filter id="shs" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#13211d" flood-opacity="0.22"/>
+  </filter><linearGradient id="mouseL" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" stop-color="#2b443b"/><stop offset="0.5" stop-color="#22362f"/><stop offset="1" stop-color="#13211d"/>
+   </linearGradient>
+   <linearGradient id="mouseHi" x1="0" y1="0" x2="0" y2="1">
+     <stop offset="0" stop-color="#fbf8f2" stop-opacity="0.26"/><stop offset="1" stop-color="#fbf8f2" stop-opacity="0"/>
+   </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="#e9e2d4"/>
+  <circle cx="500" cy="505" r="372" fill="#f4efe5"/>
+  <circle cx="500" cy="505" r="420" fill="none" stroke="#13211d" stroke-opacity="0.09" stroke-width="2"/>
+  <circle cx="500" cy="505" r="448" fill="none" stroke="#13211d" stroke-opacity="0.05" stroke-width="2" stroke-dasharray="4 14"/>
+  <circle cx="500" cy="505" r="330" fill="#ff5a36" fill-opacity="0.1"/>
+  <g fill="none" stroke="#13211d" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round">
+    <path d="M92 120h26M105 107v26"/>
+    <path d="M882 120h26M895 107v26"/>
+    <path d="M92 880h26M105 867v26"/>
+    <path d="M882 880h26M895 867v26"/>
+  </g>
+  <circle cx="640" cy="150" r="10" fill="#ff5a36"/>
+  <circle cx="360" cy="860" r="6" fill="#13211d" fill-opacity="0.45"/>
+  
+  <ellipse cx="500" cy="828" rx="250" ry="24" fill="#13211d" fill-opacity="0.12"/>
+  
+  <g filter="url(#sh)" transform="rotate(-16 500 520)">
+    <!-- body -->
+    <path d="M500 238C652 238 742 372 742 548C742 706 654 802 500 802C346 802 258 706 258 548C258 372 348 238 500 238Z" fill="url(#mouseL)"/>
+    <path d="M500 238C652 238 742 372 742 548C742 706 654 802 500 802C346 802 258 706 258 548C258 372 348 238 500 238Z" fill="none" stroke="#0c1613" stroke-width="8"/>
+    <!-- top highlight -->
+    <path d="M500 270C620 270 700 380 704 520C640 420 560 390 500 392C440 390 360 420 296 520C300 380 380 270 500 270Z" fill="url(#mouseHi)"/>
+    <!-- button split -->
+    <path d="M500 250V418" stroke="#0c1613" stroke-width="9" stroke-linecap="round"/>
+    <path d="M262 480C330 430 422 414 500 414C578 414 670 430 738 480" fill="none" stroke="#0c1613" stroke-width="8" stroke-opacity="0.7"/>
+    <!-- scroll wheel -->
+    <rect x="477" y="300" width="46" height="132" rx="23" fill="#0c1613"/>
+    <rect x="486" y="312" width="28" height="96" rx="14" fill="#ff5a36"/>
+    <path d="M492 336h16M492 356h16M492 376h16M492 396h16" stroke="#0c1613" stroke-opacity="0.35" stroke-width="4" stroke-linecap="round"/>
+    <!-- dpi button under wheel -->
+    <rect x="482" y="436" width="36" height="14" rx="7" fill="#fbf8f2" fill-opacity="0.24"/>
+    <!-- side buttons -->
+    <rect x="246" y="498" width="26" height="70" rx="13" fill="#ff5a36"/>
+    <rect x="250" y="590" width="22" height="58" rx="11" fill="#22362f" stroke="#0c1613" stroke-width="5"/>
+    <!-- brand dot -->
+    <circle cx="500" cy="700" r="17" fill="none" stroke="#fbf8f2" stroke-opacity="0.35" stroke-width="5"/>
+    <circle cx="500" cy="700" r="5" fill="#ff5a36"/>
+    <!-- front seam -->
+    <path d="M330 720C400 766 600 766 670 720" fill="none" stroke="#0c1613" stroke-width="8" stroke-opacity="0.55" stroke-linecap="round"/>
+  </g>
+  <!-- motion lines -->
+  <g stroke="#13211d" stroke-opacity="0.35" stroke-width="6" stroke-linecap="round">
+    <path d="M176 318h84"/><path d="M148 356h62"/><path d="M182 394h48"/>
+  </g>
+</svg>

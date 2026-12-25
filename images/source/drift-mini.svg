@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Illustration of the Drift Mini portable speaker wrapped in ember-orange fabric with a woven carry loop.">
+  <defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#13211d" flood-opacity="0.26"/>
+  </filter>
+  <filter id="shs" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#13211d" flood-opacity="0.22"/>
+  </filter><linearGradient id="driftBody" x1="0" y1="0" x2="1" y2="0">
+     <stop offset="0" stop-color="#d9431f"/><stop offset="0.28" stop-color="#ff5a36"/><stop offset="0.62" stop-color="#ff7c5e"/><stop offset="1" stop-color="#e04a25"/>
+   </linearGradient>
+   <pattern id="weave" width="14" height="14" patternUnits="userSpaceOnUse">
+     <path d="M0 7h14M7 0v14" stroke="#0c1613" stroke-opacity="0.2" stroke-width="2"/>
+   </pattern>
+   <clipPath id="driftClip"><rect x="318" y="322" width="364" height="424" rx="158"/></clipPath>
+  </defs>
+  <rect width="1000" height="1000" fill="#e9e2d4"/>
+  <circle cx="500" cy="505" r="372" fill="#f4efe5"/>
+  <circle cx="500" cy="505" r="420" fill="none" stroke="#13211d" stroke-opacity="0.09" stroke-width="2"/>
+  <circle cx="500" cy="505" r="448" fill="none" stroke="#13211d" stroke-opacity="0.05" stroke-width="2" stroke-dasharray="4 14"/>
+  <circle cx="500" cy="505" r="330" fill="#ff5a36" fill-opacity="0.1"/>
+  <g fill="none" stroke="#13211d" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round">
+    <path d="M92 120h26M105 107v26"/>
+    <path d="M882 120h26M895 107v26"/>
+    <path d="M92 880h26M105 867v26"/>
+    <path d="M882 880h26M895 867v26"/>
+  </g>
+  <circle cx="640" cy="150" r="10" fill="#ff5a36"/>
+  <circle cx="360" cy="860" r="6" fill="#13211d" fill-opacity="0.45"/>
+  
+  <ellipse cx="500" cy="828" rx="250" ry="24" fill="#13211d" fill-opacity="0.12"/>
+  
+  <!-- sound arcs -->
+  <g fill="none" stroke="#13211d" stroke-linecap="round" opacity="0.55">
+    <path d="M250 470C214 500 214 566 250 596" stroke-width="12"/>
+    <path d="M198 432C136 490 136 580 198 638" stroke-width="10"/>
+    <path d="M750 470C786 500 786 566 750 596" stroke-width="12"/>
+    <path d="M802 432C864 490 864 580 802 638" stroke-width="10"/>
+  </g>
+  <g filter="url(#sh)">
+    <!-- loop -->
+    <path d="M614 358C742 318 776 424 686 470" fill="none" stroke="#13211d" stroke-width="22" stroke-linecap="round"/>
+    <path d="M614 358C742 318 776 424 686 470" fill="none" stroke="#fbf8f2" stroke-opacity="0.2" stroke-width="6" stroke-linecap="round" stroke-dasharray="10 12"/>
+    <!-- body -->
+    <rect x="318" y="322" width="364" height="424" rx="158" fill="url(#driftBody)"/>
+    <g clip-path="url(#driftClip)">
+      <rect x="318" y="322" width="364" height="424" fill="url(#weave)"/>
+      <path d="M318 760L470 322h58L376 760Z" fill="#fbf8f2" fill-opacity="0.12"/>
+      <rect x="318" y="640" width="364" height="110" fill="#13211d" fill-opacity="0.22"/>
+    </g>
+    <rect x="318" y="322" width="364" height="424" rx="158" fill="none" stroke="#13211d" stroke-opacity="0.35" stroke-width="4"/>
+    <!-- top control plate -->
+    <rect x="404" y="352" width="192" height="66" rx="33" fill="#13211d"/>
+    <circle cx="446" cy="385" r="17" fill="#fbf8f2" fill-opacity="0.12"/>
+    <path d="M438 385h16M446 377v16" stroke="#fbf8f2" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="500" cy="385" r="9" fill="#ff7c5e"/>
+    <circle cx="554" cy="385" r="17" fill="#fbf8f2" fill-opacity="0.12"/>
+    <path d="M546 385h16" stroke="#fbf8f2" stroke-width="4" stroke-linecap="round"/>
+    <!-- side buttons -->
+    <rect x="676" y="462" width="16" height="46" rx="8" fill="#13211d"/>
+    <rect x="676" y="520" width="16" height="46" rx="8" fill="#13211d"/>
+    <!-- badge + usb -->
+    <rect x="452" y="684" width="96" height="30" rx="15" fill="#fbf8f2" fill-opacity="0.92"/>
+    <text x="500" y="705" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" letter-spacing="2" fill="#13211d">B</text>
+    <rect x="482" y="730" width="36" height="10" rx="5" fill="#0c1613" fill-opacity="0.75"/>
+  </g>
+</svg>

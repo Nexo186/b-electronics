@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Illustration of the Loop Mag magnetic battery pack snapping onto the back of a charcoal smartphone, with an orange magnetic ring.">
+  <defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#13211d" flood-opacity="0.26"/>
+  </filter>
+  <filter id="shs" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#13211d" flood-opacity="0.22"/>
+  </filter><linearGradient id="phoneL" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" stop-color="#2d463d"/><stop offset="1" stop-color="#13211d"/>
+   </linearGradient>
+   <linearGradient id="loopL" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" stop-color="#ff7c5e"/><stop offset="1" stop-color="#e84822"/>
+   </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="#e9e2d4"/>
+  <circle cx="500" cy="505" r="372" fill="#f4efe5"/>
+  <circle cx="500" cy="505" r="420" fill="none" stroke="#13211d" stroke-opacity="0.09" stroke-width="2"/>
+  <circle cx="500" cy="505" r="448" fill="none" stroke="#13211d" stroke-opacity="0.05" stroke-width="2" stroke-dasharray="4 14"/>
+  <circle cx="500" cy="505" r="330" fill="#ff5a36" fill-opacity="0.1"/>
+  <g fill="none" stroke="#13211d" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round">
+    <path d="M92 120h26M105 107v26"/>
+    <path d="M882 120h26M895 107v26"/>
+    <path d="M92 880h26M105 867v26"/>
+    <path d="M882 880h26M895 867v26"/>
+  </g>
+  <circle cx="640" cy="150" r="10" fill="#ff5a36"/>
+  <circle cx="360" cy="860" r="6" fill="#13211d" fill-opacity="0.45"/>
+  
+  <ellipse cx="500" cy="828" rx="250" ry="24" fill="#13211d" fill-opacity="0.12"/>
+  
+  <g filter="url(#sh)">
+    <!-- phone back -->
+    <g transform="rotate(-7 430 500)">
+      <rect x="278" y="196" width="304" height="612" rx="58" fill="url(#phoneL)" stroke="#0c1613" stroke-width="8"/>
+      <rect x="296" y="214" width="268" height="576" rx="44" fill="#13211d" fill-opacity="0.5"/>
+      <!-- camera island -->
+      <rect x="316" y="236" width="140" height="140" rx="36" fill="#0c1613"/>
+      <circle cx="358" cy="278" r="30" fill="#22362f" stroke="#0c1613" stroke-width="7"/>
+      <circle cx="358" cy="278" r="16" fill="#0a1411"/><circle cx="350" cy="270" r="6" fill="#fbf8f2" fill-opacity="0.4"/>
+      <circle cx="414" cy="278" r="30" fill="#22362f" stroke="#0c1613" stroke-width="7"/>
+      <circle cx="414" cy="278" r="16" fill="#0a1411"/><circle cx="406" cy="270" r="6" fill="#fbf8f2" fill-opacity="0.4"/>
+      <circle cx="358" cy="334" r="26" fill="none" stroke="#0c1613" stroke-width="8"/>
+      <circle cx="414" cy="334" r="26" fill="none" stroke="#0c1613" stroke-width="8"/>
+      <circle cx="386" cy="382" r="12" fill="#ff5a36"/>
+      <circle cx="430" cy="520" r="92" fill="none" stroke="#fbf8f2" stroke-opacity="0.16" stroke-width="16" stroke-dasharray="6 10"/>
+      <circle cx="430" cy="500" r="26" fill="#fbf8f2" fill-opacity="0.1"/>
+    </g>
+    <!-- battery pack overlapping -->
+    <g transform="rotate(6 590 570)">
+      <rect x="438" y="372" width="304" height="382" rx="68" fill="url(#loopL)" stroke="#0c1613" stroke-width="8"/>
+      <rect x="458" y="392" width="264" height="342" rx="54" fill="none" stroke="#fbf8f2" stroke-opacity="0.25" stroke-width="5"/>
+      <!-- magnets ring hint -->
+      <circle cx="590" cy="548" r="86" fill="none" stroke="#fbf8f2" stroke-opacity="0.5" stroke-width="22" stroke-dasharray="4 16" stroke-linecap="round"/>
+      <circle cx="590" cy="548" r="60" fill="#fbf8f2" fill-opacity="0.12"/>
+      <!-- charge indicator -->
+      <circle cx="590" cy="548" r="34" fill="#fbf8f2"/>
+      <path d="M596 522l-24 32h20l-8 24 26-34h-20Z" fill="#ff5a36" stroke="#0c1613" stroke-width="4" stroke-linejoin="round"/>
+      <!-- LED dots -->
+      <g fill="#fbf8f2">
+        <circle cx="526" cy="706" r="8"/><circle cx="558" cy="706" r="8"/><circle cx="590" cy="706" r="8"/><circle cx="622" cy="706" r="8"/>
+      </g>
+      <circle cx="654" cy="706" r="8" fill="#0c1613" fill-opacity="0.35"/>
+      <!-- usb-c port -->
+      <rect x="566" y="734" width="48" height="10" rx="5" fill="#0c1613" fill-opacity="0.6"/>
+      <rect x="466" y="404" width="18" height="120" rx="9" fill="#fbf8f2" fill-opacity="0.22"/>
+    </g>
+  </g>
+  <!-- snap sparks -->
+  <g fill="none" stroke="#ff5a36" stroke-width="8" stroke-linecap="round">
+    <path d="M432 300l24-22"/><path d="M456 344l30-8"/><path d="M420 368l-6 30"/>
+  </g>
+</svg>

@@ -1,0 +1,13 @@
+# OS / editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# Dependencies (not needed to run the site, only for optional tooling)
+node_modules/
+npm-debug.log*
+
+# Local environment files
+.env
+.env.*

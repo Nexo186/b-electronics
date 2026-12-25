@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Illustration of Pulse Buds true-wireless earbuds resting in an open charcoal charging case with an orange interior.">
+  <defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#13211d" flood-opacity="0.26"/>
+  </filter>
+  <filter id="shs" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#13211d" flood-opacity="0.22"/>
+  </filter><linearGradient id="caseL" x1="0" y1="0" x2="0" y2="1">
+     <stop offset="0" stop-color="#22362f"/><stop offset="1" stop-color="#13211d"/>
+   </linearGradient>
+   <linearGradient id="lidL" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" stop-color="#f4efe5"/><stop offset="1" stop-color="#e9e2d4"/>
+   </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="#e9e2d4"/>
+  <circle cx="500" cy="505" r="372" fill="#f4efe5"/>
+  <circle cx="500" cy="505" r="420" fill="none" stroke="#13211d" stroke-opacity="0.09" stroke-width="2"/>
+  <circle cx="500" cy="505" r="448" fill="none" stroke="#13211d" stroke-opacity="0.05" stroke-width="2" stroke-dasharray="4 14"/>
+  <circle cx="500" cy="505" r="330" fill="#ff5a36" fill-opacity="0.1"/>
+  <g fill="none" stroke="#13211d" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round">
+    <path d="M92 120h26M105 107v26"/>
+    <path d="M882 120h26M895 107v26"/>
+    <path d="M92 880h26M105 867v26"/>
+    <path d="M882 880h26M895 867v26"/>
+  </g>
+  <circle cx="640" cy="150" r="10" fill="#ff5a36"/>
+  <circle cx="360" cy="860" r="6" fill="#13211d" fill-opacity="0.45"/>
+  
+  <ellipse cx="500" cy="828" rx="250" ry="24" fill="#13211d" fill-opacity="0.12"/>
+  
+  <g filter="url(#sh)">
+    <!-- open lid behind -->
+    <g transform="rotate(-7 500 470)">
+      <rect x="324" y="292" width="352" height="228" rx="96" fill="url(#lidL)" stroke="#13211d" stroke-width="8"/>
+      <rect x="352" y="318" width="296" height="150" rx="68" fill="#13211d" fill-opacity="0.08"/>
+      <circle cx="500" cy="330" r="9" fill="#ff5a36"/>
+    </g>
+    <!-- case interior -->
+    <rect x="292" y="448" width="416" height="272" rx="116" fill="#13211d" fill-opacity="0.35"/>
+    <rect x="300" y="430" width="400" height="260" rx="112" fill="url(#lidL)" stroke="#13211d" stroke-width="8"/>
+    <ellipse cx="500" cy="470" rx="168" ry="34" fill="#13211d" fill-opacity="0.16"/>
+    <!-- left bud -->
+    <g transform="rotate(-12 404 520)">
+      <ellipse cx="404" cy="500" rx="62" ry="56" fill="#13211d"/>
+      <ellipse cx="404" cy="500" rx="38" ry="34" fill="#22362f"/>
+      <circle cx="388" cy="490" r="14" fill="#fbf8f2" fill-opacity="0.14"/>
+      <rect x="394" y="538" width="30" height="118" rx="15" fill="#13211d"/>
+      <rect x="394" y="612" width="30" height="10" rx="5" fill="#ff5a36"/>
+      <circle cx="418" cy="520" r="6" fill="#ff5a36"/>
+    </g>
+    <!-- right bud -->
+    <g transform="rotate(12 596 520)">
+      <ellipse cx="596" cy="500" rx="62" ry="56" fill="#13211d"/>
+      <ellipse cx="596" cy="500" rx="38" ry="34" fill="#22362f"/>
+      <circle cx="580" cy="490" r="14" fill="#fbf8f2" fill-opacity="0.14"/>
+      <rect x="576" y="538" width="30" height="118" rx="15" fill="#13211d"/>
+      <rect x="576" y="612" width="30" height="10" rx="5" fill="#fbf8f2" fill-opacity="0.3"/>
+      <circle cx="574" cy="520" r="6" fill="#ff5a36"/>
+    </g>
+    <!-- front lip of case -->
+    <path d="M300 560H700V578C700 646 644 692 576 692H424C356 692 300 646 300 578Z" fill="url(#caseL)"/>
+    <path d="M300 578C300 646 356 692 424 692H576C644 692 700 646 700 578" fill="none" stroke="#fbf8f2" stroke-opacity="0.14" stroke-width="6"/>
+    <rect x="462" y="664" width="76" height="8" rx="4" fill="#fbf8f2" fill-opacity="0.28"/>
+    <circle cx="336" cy="604" r="6" fill="#ff5a36"/>
+  </g>
+</svg>

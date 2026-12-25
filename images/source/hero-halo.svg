@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1110" role="img" aria-label="Halo One over-ear headphones in charcoal with ember-orange ear cushions on a warm sand backdrop.">
+  <defs>
+    <linearGradient id="hbg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#efe8db"/><stop offset="1" stop-color="#ddd3c1"/>
+    </linearGradient>
+    <linearGradient id="hcup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f4a40"/><stop offset="0.55" stop-color="#22362f"/><stop offset="1" stop-color="#13211d"/>
+    </linearGradient>
+    <linearGradient id="hband" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#13211d"/><stop offset="0.5" stop-color="#2c453c"/><stop offset="1" stop-color="#13211d"/>
+    </linearGradient>
+    <linearGradient id="hcushion" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ff8a67"/><stop offset="1" stop-color="#f04a24"/>
+    </linearGradient>
+    <filter id="hshadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="30" stdDeviation="24" flood-color="#13211d" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+
+  <rect width="1000" height="1110" fill="url(#hbg)"/>
+  <circle cx="500" cy="470" r="378" fill="#ff5a36"/>
+  <circle cx="500" cy="470" r="378" fill="none" stroke="#13211d" stroke-opacity="0.15" stroke-width="2"/>
+  <circle cx="500" cy="470" r="430" fill="none" stroke="#13211d" stroke-opacity="0.1" stroke-width="2" stroke-dasharray="3 15"/>
+  <path d="M0 940L1000 760V1110H0Z" fill="#f4efe5" fill-opacity="0.5"/>
+  <path d="M0 1020L1000 900V1110H0Z" fill="#f4efe5" fill-opacity="0.65"/>
+
+  <!-- plus marks -->
+  <g fill="none" stroke="#f4efe5" stroke-width="3" stroke-linecap="round" opacity="0.85">
+    <path d="M96 112h24M108 100v24"/><path d="M880 104h24M892 92v24"/>
+  </g>
+  <g fill="none" stroke="#13211d" stroke-width="3" stroke-linecap="round" opacity="0.35">
+    <path d="M88 1000h24M100 988v24"/><path d="M888 952h24M900 940v24"/>
+  </g>
+
+  <!-- small capsule note -->
+  <g transform="rotate(-8 800 250)">
+    <rect x="706" y="212" width="196" height="70" rx="35" fill="#fbf8f2" stroke="#13211d" stroke-width="4"/>
+    <circle cx="740" cy="247" r="10" fill="#ff5a36"/>
+    <text x="762" y="254" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" letter-spacing="2.5" fill="#13211d">42H BATTERY</text>
+  </g>
+
+  <ellipse cx="500" cy="968" rx="300" ry="34" fill="#13211d" fill-opacity="0.2"/>
+
+  <g filter="url(#hshadow)">
+    <!-- headband -->
+    <path d="M262 650C262 300 738 300 738 650" fill="none" stroke="url(#hband)" stroke-width="84" stroke-linecap="round"/>
+    <path d="M292 650C292 336 708 336 708 650" fill="none" stroke="#f4efe5" stroke-opacity="0.16" stroke-width="24" stroke-linecap="round"/>
+    <path d="M364 430C420 372 580 372 636 430" fill="none" stroke="#13211d" stroke-width="44" stroke-linecap="round"/>
+    <path d="M372 430C428 380 572 380 628 430" fill="none" stroke="#ff5a36" stroke-width="9" stroke-linecap="round"/>
+    <!-- left cup -->
+    <rect x="186" y="586" width="186" height="314" rx="88" fill="url(#hcup)"/>
+    <rect x="214" y="616" width="38" height="254" rx="19" fill="#fbf8f2" fill-opacity="0.1"/>
+    <rect x="262" y="602" width="128" height="282" rx="62" fill="url(#hcushion)"/>
+    <rect x="286" y="632" width="80" height="222" rx="40" fill="#0c1613" fill-opacity="0.9"/>
+    <rect x="304" y="660" width="44" height="166" rx="22" fill="#22362f" fill-opacity="0.9"/>
+    <!-- right cup -->
+    <rect x="628" y="586" width="186" height="314" rx="88" fill="url(#hcup)"/>
+    <rect x="748" y="616" width="38" height="254" rx="19" fill="#fbf8f2" fill-opacity="0.1"/>
+    <rect x="610" y="602" width="128" height="282" rx="62" fill="url(#hcushion)"/>
+    <rect x="634" y="632" width="80" height="222" rx="40" fill="#0c1613" fill-opacity="0.9"/>
+    <rect x="652" y="660" width="44" height="166" rx="22" fill="#22362f" fill-opacity="0.9"/>
+    <!-- yokes -->
+    <rect x="246" y="540" width="52" height="76" rx="22" fill="#13211d"/>
+    <rect x="702" y="540" width="52" height="76" rx="22" fill="#13211d"/>
+    <circle cx="272" cy="564" r="8" fill="#ff5a36"/>
+    <circle cx="728" cy="564" r="8" fill="#ff5a36"/>
+    <!-- details -->
+    <circle cx="270" cy="838" r="8" fill="#ff5a36"/>
+    <path d="M700 720h16M700 744h16M700 768h16" stroke="#fbf8f2" stroke-opacity="0.35" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- badge -->
+  <g transform="rotate(7 206 292)">
+    <circle cx="206" cy="292" r="84" fill="#13211d"/>
+    <circle cx="206" cy="292" r="68" fill="none" stroke="#ff5a36" stroke-width="4" stroke-dasharray="3 10"/>
+    <text x="206" y="282" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700" fill="#f4efe5">B</text>
+    <text x="206" y="314" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" letter-spacing="2.5" fill="#ff7c5e">FLAGSHIP</text>
+  </g>
+</svg>

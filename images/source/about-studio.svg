@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000" role="img" aria-label="Illustration of the B studio desk: a monitor with a spectrum display, keyboard, headphones, speaker, lamp and plant.">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7f2e8"/><stop offset="1" stop-color="#e8e0d0"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#d8cdb9"/><stop offset="1" stop-color="#cbbfa9"/>
+    </linearGradient>
+    <linearGradient id="scr" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fdfaf3"/><stop offset="1" stop-color="#ebe3d4"/>
+    </linearGradient>
+    <linearGradient id="deskTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c453c"/><stop offset="1" stop-color="#13211d"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#13211d" flood-opacity="0.22"/>
+    </filter>
+    <clipPath id="winClip"><rect x="80" y="96" width="300" height="340" rx="150"/></clipPath>
+  </defs>
+
+  <!-- wall + floor -->
+  <rect width="1400" height="1000" fill="url(#wall)"/>
+  <rect y="812" width="1400" height="188" fill="url(#floor)"/>
+  <path d="M0 812h1400" stroke="#13211d" stroke-opacity="0.15" stroke-width="3"/>
+
+  <!-- big accent sun -->
+  <circle cx="1080" cy="250" r="188" fill="#ff5a36"/>
+  <circle cx="1080" cy="250" r="222" fill="none" stroke="#13211d" stroke-opacity="0.14" stroke-width="3" stroke-dasharray="3 14"/>
+  <circle cx="1080" cy="250" r="188" fill="none" stroke="#13211d" stroke-opacity="0.14" stroke-width="3"/>
+
+  <!-- arched window -->
+  <g>
+    <path d="M80 436V246a150 150 0 0 1 300 0v190Z" fill="#13211d"/>
+    <g clip-path="url(#winClip)">
+      <rect x="80" y="96" width="300" height="340" fill="#bfd3c8"/>
+      <rect x="80" y="96" width="300" height="200" fill="#d7e3da"/>
+      <circle cx="168" cy="212" r="46" fill="#ffd9a0"/>
+      <path d="M60 400C140 330 220 388 300 320C350 280 390 320 420 300V460H60Z" fill="#22362f" fill-opacity="0.55"/>
+      <path d="M60 440C160 380 250 432 400 366V460H60Z" fill="#13211d" fill-opacity="0.75"/>
+    </g>
+    <path d="M230 96V436M80 300h300" stroke="#13211d" stroke-width="12"/>
+    <rect x="66" y="436" width="328" height="22" rx="8" fill="#13211d"/>
+  </g>
+
+  <!-- small frames / notes on wall -->
+  <g transform="rotate(-3 410 150)">
+    <rect x="410" y="104" width="150" height="112" rx="8" fill="#fbf8f2" stroke="#13211d" stroke-width="6"/>
+    <path d="M432 186l30-34 22 20 26-38 28 52Z" fill="#13211d" fill-opacity="0.75"/>
+    <circle cx="444" cy="134" r="10" fill="#ff5a36"/>
+  </g>
+  <g transform="rotate(4 470 280)">
+    <rect x="420" y="252" width="108" height="86" rx="8" fill="#ff5a36" stroke="#13211d" stroke-width="6"/>
+    <text x="474" y="292" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#13211d">SHIP</text>
+    <text x="474" y="320" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#13211d">IT</text>
+  </g>
+  <g fill="none" stroke="#13211d" stroke-opacity="0.25" stroke-width="3" stroke-linecap="round">
+    <path d="M1210 110h26M1223 97v26"/><path d="M596 456h26M609 443v26"/><path d="M60 600h26M73 587v26"/>
+  </g>
+
+  <!-- pendant lamp -->
+  <path d="M890 0V190" stroke="#13211d" stroke-width="6"/>
+  <path d="M836 190h108l34 78H802Z" fill="#13211d"/>
+  <path d="M870 190h40l18 78h-76Z" fill="#ff5a36" fill-opacity="0.55"/>
+  <ellipse cx="890" cy="272" rx="70" ry="12" fill="#ffd9a0" fill-opacity="0.8"/>
+
+  <!-- plant -->
+  <g>
+    <ellipse cx="170" cy="762" rx="64" ry="12" fill="#13211d" fill-opacity="0.16"/>
+    <path d="M128 660h84l-12 104h-60Z" fill="#ff5a36"/>
+    <rect x="122" y="644" width="96" height="24" rx="10" fill="#13211d"/>
+    <g fill="none" stroke="#13211d" stroke-width="7" stroke-linecap="round">
+      <path d="M170 644C168 560 150 520 120 488"/>
+      <path d="M170 644C172 572 196 536 226 504"/>
+      <path d="M170 644V470"/>
+    </g>
+    <g fill="#13211d">
+      <ellipse cx="112" cy="482" rx="38" ry="17" transform="rotate(-34 112 482)"/>
+      <ellipse cx="232" cy="498" rx="38" ry="17" transform="rotate(34 232 498)"/>
+      <ellipse cx="170" cy="464" rx="20" ry="40"/>
+      <ellipse cx="140" cy="560" rx="32" ry="14" transform="rotate(-28 140 560)" fill="#22362f"/>
+      <ellipse cx="202" cy="566" rx="32" ry="14" transform="rotate(28 202 566)" fill="#22362f"/>
+    </g>
+  </g>
+
+  <!-- desk -->
+  <ellipse cx="720" cy="892" rx="520" ry="24" fill="#13211d" fill-opacity="0.18"/>
+  <rect x="196" y="776" width="1060" height="38" rx="14" fill="url(#deskTop)"/>
+  <rect x="196" y="776" width="1060" height="10" rx="5" fill="#fbf8f2" fill-opacity="0.18"/>
+  <rect x="256" y="814" width="38" height="150" fill="#13211d"/>
+  <rect x="1158" y="814" width="38" height="150" fill="#13211d"/>
+  <rect x="600" y="814" width="250" height="92" rx="10" fill="#22362f"/>
+  <rect x="624" y="840" width="202" height="14" rx="7" fill="#fbf8f2" fill-opacity="0.2"/>
+  <circle cx="720" cy="880" r="9" fill="#ff5a36"/>
+
+  <!-- monitor -->
+  <g filter="url(#soft)">
+    <rect x="498" y="306" width="466" height="314" rx="26" fill="#13211d"/>
+    <rect x="520" y="328" width="422" height="262" rx="12" fill="url(#scr)"/>
+    <rect x="548" y="356" width="132" height="16" rx="8" fill="#13211d"/>
+    <rect x="548" y="384" width="86" height="10" rx="5" fill="#13211d" fill-opacity="0.35"/>
+    <circle cx="906" cy="364" r="9" fill="#ff5a36"/>
+    <rect x="548" y="420" width="150" height="120" rx="14" fill="#13211d" fill-opacity="0.08"/>
+    <path d="M568 512l30-40 26 24 34-52 30 40" fill="none" stroke="#ff5a36" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="716" y="503" width="12" height="90" rx="6" fill="#13211d" fill-opacity="0.72"/><rect x="736" y="478" width="12" height="140" rx="6" fill="#ff5a36" fill-opacity="0.95"/><rect x="756" y="513" width="12" height="70" rx="6" fill="#13211d" fill-opacity="0.72"/><rect x="776" y="463" width="12" height="170" rx="6" fill="#13211d" fill-opacity="0.72"/><rect x="796" y="493" width="12" height="110" rx="6" fill="#ff5a36" fill-opacity="0.95"/><rect x="816" y="453" width="12" height="190" rx="6" fill="#13211d" fill-opacity="0.72"/><rect x="836" y="508" width="12" height="80" rx="6" fill="#13211d" fill-opacity="0.72"/><rect x="856" y="473" width="12" height="150" rx="6" fill="#ff5a36" fill-opacity="0.95"/><rect x="876" y="498" width="12" height="100" rx="6" fill="#13211d" fill-opacity="0.72"/><rect x="896" y="518" width="12" height="60" rx="6" fill="#13211d" fill-opacity="0.72"/>
+    <rect x="548" y="558" width="366" height="10" rx="5" fill="#13211d" fill-opacity="0.14"/>
+    <rect x="548" y="558" width="228" height="10" rx="5" fill="#ff5a36"/>
+    <rect x="718" y="620" width="26" height="36" fill="#13211d"/>
+    <rect x="654" y="654" width="154" height="16" rx="8" fill="#13211d"/>
+  </g>
+
+  <!-- headphones on stand (left of monitor) -->
+  <g>
+    <ellipse cx="360" cy="772" rx="92" ry="12" fill="#13211d" fill-opacity="0.2"/>
+    <rect x="342" y="650" width="36" height="24" rx="8" fill="#13211d"/>
+    <rect x="354" y="452" width="12" height="222" rx="6" fill="#13211d"/>
+    <rect x="318" y="652" width="84" height="18" rx="9" fill="#13211d"/>
+    <g filter="url(#soft)">
+      <path d="M304 610C304 472 416 472 416 610" fill="none" stroke="#13211d" stroke-width="30" stroke-linecap="round"/>
+      <path d="M314 606C314 492 406 492 406 606" fill="none" stroke="#f4efe5" stroke-opacity="0.18" stroke-width="8" stroke-linecap="round"/>
+      <rect x="272" y="578" width="66" height="118" rx="32" fill="#13211d"/>
+      <rect x="292" y="590" width="44" height="96" rx="22" fill="#ff5a36"/>
+      <rect x="384" y="578" width="66" height="118" rx="32" fill="#13211d"/>
+      <rect x="398" y="590" width="44" height="96" rx="22" fill="#ff5a36"/>
+    </g>
+  </g>
+
+  <!-- desk speaker -->
+  <g filter="url(#soft)">
+    <rect x="1062" y="646" width="150" height="134" rx="42" fill="#ff5a36"/>
+    <rect x="1084" y="668" width="106" height="90" rx="28" fill="#13211d" fill-opacity="0.2"/>
+    <circle cx="1112" cy="712" r="20" fill="#13211d"/>
+    <circle cx="1112" cy="712" r="7" fill="#fbf8f2" fill-opacity="0.35"/>
+    <circle cx="1166" cy="712" r="12" fill="#fbf8f2"/>
+    <rect x="1104" y="752" width="66" height="8" rx="4" fill="#0c1613" fill-opacity="0.45"/>
+  </g>
+
+  <!-- keyboard -->
+  <g filter="url(#soft)" transform="rotate(-2 660 758)">
+    <rect x="506" y="736" width="330" height="44" rx="14" fill="#13211d"/>
+    <g fill="#fbf8f2" fill-opacity="0.82">
+      <rect x="520" y="744" width="19" height="10" rx="3"/><rect x="520" y="758" width="19" height="10" rx="3"/><rect x="545" y="744" width="19" height="10" rx="3"/><rect x="545" y="758" width="19" height="10" rx="3"/><rect x="570" y="744" width="19" height="10" rx="3"/><rect x="570" y="758" width="19" height="10" rx="3"/><rect x="595" y="744" width="19" height="10" rx="3"/><rect x="595" y="758" width="19" height="10" rx="3"/><rect x="620" y="744" width="19" height="10" rx="3"/><rect x="620" y="758" width="19" height="10" rx="3"/><rect x="645" y="744" width="19" height="10" rx="3"/><rect x="645" y="758" width="19" height="10" rx="3"/><rect x="670" y="744" width="19" height="10" rx="3"/><rect x="670" y="758" width="19" height="10" rx="3"/><rect x="695" y="744" width="19" height="10" rx="3"/><rect x="695" y="758" width="19" height="10" rx="3"/><rect x="720" y="744" width="19" height="10" rx="3"/><rect x="720" y="758" width="19" height="10" rx="3"/><rect x="745" y="744" width="19" height="10" rx="3"/><rect x="745" y="758" width="19" height="10" rx="3"/><rect x="770" y="744" width="19" height="10" rx="3"/><rect x="770" y="758" width="19" height="10" rx="3"/><rect x="795" y="744" width="19" height="10" rx="3"/><rect x="795" y="758" width="19" height="10" rx="3"/>
+    </g>
+    <rect x="790" y="744" width="34" height="24" rx="6" fill="#ff5a36"/>
+  </g>
+
+  <!-- mouse + mug + notebook -->
+  <g filter="url(#soft)">
+    <ellipse cx="902" cy="762" rx="32" ry="20" fill="#22362f"/>
+    <rect x="896" y="738" width="10" height="18" rx="5" fill="#ff5a36"/>
+  </g>
+  <g>
+    <rect x="972" y="722" width="66" height="56" rx="12" fill="#fbf8f2" stroke="#13211d" stroke-width="5"/>
+    <path d="M1038 738h14a14 14 0 0 1 0 28h-14" fill="none" stroke="#13211d" stroke-width="7"/>
+    <path d="M990 706c-8-12 8-16 0-28M1012 706c-8-12 8-16 0-28" fill="none" stroke="#13211d" stroke-width="5" stroke-linecap="round" opacity="0.4"/>
+  </g>
+  <g transform="rotate(5 600 752)">
+    <rect x="562" y="724" width="120" height="40" rx="8" fill="#fbf8f2" stroke="#13211d" stroke-width="5"/>
+    <path d="M586 736h60M586 748h40" stroke="#13211d" stroke-width="4" stroke-linecap="round" opacity="0.35"/>
+  </g>
+</svg>

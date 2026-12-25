@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>B — Electronics with less noise and more signal</title>
+  <meta name="description" id="meta-description" content="B is a curated electronics store for audio, desk, power and wearable tech. Fewer, better devices, tested for 30 nights and built to be repaired.">
+  <meta name="theme-color" content="#13211d">
+  <meta property="og:title" content="B — Electronics with less noise and more signal">
+  <meta property="og:description" content="B is a curated electronics store for audio, desk, power and wearable tech. Fewer, better devices, tested for 30 nights and built to be repaired.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="announcement">
+  <div class="container announcement__inner">
+    <p><span class="pulse-dot" aria-hidden="true"></span> Free carbon-neutral shipping on orders over $75</p>
+    <p class="announcement__extra">30-night home trial &middot; 2-year warranty</p>
+  </div>
+</div>
+
+<header class="site-header" id="site-header">
+  <div class="container site-header__inner">
+    <a class="brand" href="index.html" aria-label="B — home">
+      <span aria-hidden="true">B</span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <ul class="primary-nav__list">
+        <li><a class="nav-link is-active" href="index.html" data-nav="home" aria-current="page">Home</a></li>
+        <li><a class="nav-link" href="shop.html" data-nav="shop">Shop</a></li>
+        <li><a class="nav-link" href="product.html" data-nav="halo-one">Halo One</a></li>
+        <li><a class="nav-link" href="about.html" data-nav="about">About</a></li>
+        <li><a class="nav-link" href="support.html" data-nav="support">Support</a></li>
+      </ul>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="cart-link" href="cart.html" data-nav="cart" aria-label="Shopping bag, empty">
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5.5 8.5h13l1 11.5h-15l1-11.5Z"/>
+          <path d="M8.5 8.5V7a3.5 3.5 0 0 1 7 0v1.5"/>
+        </svg>
+        <span class="cart-link__text">Bag</span>
+        <span class="cart-link__count" data-cart-count>0</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu" data-menu-toggle>
+        <span class="menu-toggle__bars" aria-hidden="true"><span></span><span></span></span>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Mobile">
+      <ul class="mobile-menu__list">
+        <li><a class="mobile-menu__link is-active" href="index.html" data-nav="home" aria-current="page">Home</a></li>
+        <li><a class="mobile-menu__link" href="shop.html" data-nav="shop">Shop</a></li>
+        <li><a class="mobile-menu__link" href="product.html" data-nav="halo-one">Halo One</a></li>
+        <li><a class="mobile-menu__link" href="about.html" data-nav="about">About</a></li>
+        <li><a class="mobile-menu__link" href="support.html" data-nav="support">Support</a></li>
+        <li><a class="mobile-menu__link" href="cart.html" data-nav="cart">Your bag</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__footer">
+      <span>Free shipping over $75.</span>
+      <a href="support.html#contact">Need a hand?</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <p class="eyebrow">Issue 02 &middot; The desk edit</p>
+      <h1 class="hero__title" id="hero-title">Tech that <span class="hero__accent">earns</span> its place.</h1>
+      <p class="hero__lede">B is a small electronics store with a short list: audio, desk, power and wearable tech that feels good on day one and still makes sense on day 900. No 47 variations. No spec-sheet theatre. Just gear we use ourselves.</p>
+      <div class="hero__actions">
+        <a class="btn btn--accent btn--large" href="shop.html">
+          Shop the collection
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+        <a class="btn btn--ghost btn--large" href="product.html">Meet Halo One</a>
+      </div>
+      <dl class="hero__proof" aria-label="B at a glance">
+        <div>
+          <dt>from 2,400+ reviews</dt>
+          <dd>4.8/5</dd>
+        </div>
+        <div>
+          <dt>to try it at home</dt>
+          <dd>30 nights</dd>
+        </div>
+        <div>
+          <dt>warranty as standard</dt>
+          <dd>2 years</dd>
+        </div>
+      </dl>
+    </div>
+
+    <div class="hero__visual">
+      <figure class="hero__frame">
+        <img src="images/hero-halo.webp" alt="Halo One over-ear headphones in charcoal and ember orange on a warm sand backdrop." width="1000" height="1110" fetchpriority="high" decoding="async">
+      </figure>
+      <span class="hero__note">Halo One &middot; Issue 02</span>
+      <div class="hero__card">
+        <div class="hero__card-text">
+          <p class="hero__card-label">This month's pick</p>
+          <p class="hero__card-name">Halo One headphones</p>
+        </div>
+        <p class="hero__card-price">$189</p>
+        <a class="hero__card-link" href="product.html?id=halo-one" aria-label="View Halo One headphones">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="trust-strip" aria-label="Why shop with B">
+  <div class="container trust-strip__grid">
+    <div class="trust-item">
+      <span class="trust-item__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h11v9H3z"/><path d="M14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17.5" cy="17.5" r="1.8"/></svg>
+      </span>
+      <div><strong>Free shipping over $75</strong><span>Carbon-neutral delivery, tracked door to door.</span></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-item__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v4h4"/></svg>
+      </span>
+      <div><strong>30-night home trial</strong><span>Live with it. Send it back if it is not right.</span></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-item__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 5 6v5c0 4.4 2.8 8.3 7 10 4.2-1.7 7-5.6 7-10V6l-7-3Z"/><path d="m9 12 2.1 2.1L15.2 10"/></svg>
+      </span>
+      <div><strong>2-year warranty</strong><span>Parts and labour, with no receipt archaeology.</span></div>
+    </div>
+    <div class="trust-item">
+      <span class="trust-item__icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 6.5a4 4 0 0 0-5 5L4 17l3 3 5.5-5.5a4 4 0 0 0 5-5l-2.5 2.5-2.5-.5-.5-2.5 2.5-2.5Z"/></svg>
+      </span>
+      <div><strong>Repair desk</strong><span>Spare parts and flat-rate fixes after year two.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="categories-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Shop by ritual</p>
+        <h2 class="section-head__title" id="categories-title">Four rituals. Ten very good things.</h2>
+        <p class="section-head__text">Start with where the tech lives, not a brand name. Every category holds only what we would put on our own desks.</p>
+      </div>
+      <a class="btn btn--ghost section-head__link" href="shop.html">
+        View all 10 products
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+
+    <div class="category-grid">
+      <a class="category-card" href="shop.html?category=audio">
+        <img src="images/halo-one.webp" alt="Halo One headphones with ember-orange ear cushions." width="1000" height="1000" loading="lazy" decoding="async">
+        <span class="category-card__top"><span>01 &middot; Audio</span><span class="category-card__arrow" aria-hidden="true">&nearr;</span></span>
+        <span class="category-card__bottom">
+          <h3>Listen</h3>
+          <p>Headphones and speakers for the commute, the kitchen and deep focus.</p>
+        </span>
+      </a>
+      <a class="category-card" href="shop.html?category=desk">
+        <img src="images/signal-65.webp" alt="Signal 65 mechanical keyboard with a single orange accent key." width="1000" height="1000" loading="lazy" decoding="async">
+        <span class="category-card__top"><span>02 &middot; Desk</span><span class="category-card__arrow" aria-hidden="true">&nearr;</span></span>
+        <span class="category-card__bottom">
+          <h3>Focus</h3>
+          <p>Keyboards, mice, light and webcams for a desk that quietly works.</p>
+        </span>
+      </a>
+      <a class="category-card" href="shop.html?category=power">
+        <img src="images/flux-100.webp" alt="Flux 100 wall charger with two USB-C ports and one USB-A port." width="1000" height="1000" loading="lazy" decoding="async">
+        <span class="category-card__top"><span>03 &middot; Power</span><span class="category-card__arrow" aria-hidden="true">&nearr;</span></span>
+        <span class="category-card__bottom">
+          <h3>Recharge</h3>
+          <p>GaN chargers and magnetic batteries that put an end to cable clutter.</p>
+        </span>
+      </a>
+      <a class="category-card" href="shop.html?category=wearables">
+        <img src="images/tempo-watch.webp" alt="Tempo Watch with a charcoal case, dark dial and orange strap." width="1000" height="1000" loading="lazy" decoding="async">
+        <span class="category-card__top"><span>04 &middot; Wearables</span><span class="category-card__arrow" aria-hidden="true">&nearr;</span></span>
+        <span class="category-card__bottom">
+          <h3>Move</h3>
+          <p>One quiet watch for training, sleep and everything in between.</p>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand" aria-labelledby="featured-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">The short list</p>
+        <h2 class="section-head__title" id="featured-title">This month's keepers.</h2>
+        <p class="section-head__text">Four things we reach for most, from the desk to the departure gate. Each one has survived our 30-night test.</p>
+      </div>
+      <a class="btn btn--ghost section-head__link" href="shop.html">
+        Shop all products
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+      </a>
+    </div>
+    <div class="product-grid product-grid--4" id="featured-grid">
+      <noscript>
+        <p>Our featured picks this month are Halo One ($189), Pulse Buds ($79), Signal 65 ($129) and Flux 100 ($49). <a class="text-link" href="shop.html">Browse the shop</a> to see them all.</p>
+      </noscript>
+    </div>
+  </div>
+</section>
+
+<section class="section section--ink halo-feature" aria-labelledby="halo-title">
+  <span class="halo-feature__ghost" aria-hidden="true">02</span>
+  <div class="container halo-feature__grid">
+    <div class="halo-feature__media">
+      <figure class="halo-feature__frame">
+        <img src="images/halo-one.webp" alt="Halo One headphones shown in charcoal with ember-orange ear cushions." width="1000" height="1000" loading="lazy" decoding="async">
+      </figure>
+      <span class="halo-feature__tag">30-night favourite</span>
+    </div>
+    <div class="halo-feature__copy">
+      <p class="eyebrow eyebrow--light">The flagship</p>
+      <h2 class="halo-feature__title" id="halo-title">Halo One. Silence, tuned.</h2>
+      <p>We spent a year testing headphones that either cancelled too much or coloured everything. Halo One finds the middle: the train fades to a hum, the bass stays quick, and your favourite vocalist still sounds like they are standing in the room.</p>
+      <dl class="halo-feature__specs">
+        <div><dt>Battery</dt><dd>42 hours</dd></div>
+        <div><dt>Fast charge</dt><dd>10 min = 5 h</dd></div>
+        <div><dt>Call clarity</dt><dd>6 beam-forming mics</dd></div>
+        <div><dt>Weight</dt><dd>268 g</dd></div>
+      </dl>
+      <div class="halo-feature__actions">
+        <a class="btn btn--accent btn--large" href="product.html?id=halo-one">
+          Meet Halo One
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15"/><path d="m13 6 6 6-6 6"/></svg>
+        </a>
+        <p class="halo-feature__price"><strong>$189</strong> &middot; free shipping</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="values-title">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Why B</p>
+        <h2 class="section-head__title" id="values-title">We buy less. We check more.</h2>
+      </div>
+      <p class="section-head__text">A catalogue of ten is not a limitation. It is the result of saying no to a lot of fine products that were not quite right.</p>
+    </div>
+    <div class="values-grid">
+      <article class="value-card">
+        <span class="value-card__num" aria-hidden="true">01</span>
+        <h3>Chosen by humans</h3>
+        <p>Every product is pitched by someone here, then lived with for a month before it earns a place. No algorithmic shelf-fillers, no flavours of the week.</p>
+      </article>
+      <article class="value-card">
+        <span class="value-card__num" aria-hidden="true">02</span>
+        <h3>Tested for 30 nights</h3>
+        <p>We commute, cook and take calls with it. If the battery, finish or firmware starts to annoy us, it does not make the list — and you get 30 nights to feel the same way.</p>
+      </article>
+      <article class="value-card">
+        <span class="value-card__num" aria-hidden="true">03</span>
+        <h3>Built to be repaired</h3>
+        <p>Spare parts, clear guides and a flat-rate repair desk. The greenest gadget is the one that keeps working, so we stock consumables for years, not seasons.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--sand" aria-labelledby="quote-title">
+  <div class="container">
+    <figure class="quote-band">
+      <div class="quote-band__portrait">
+        <img src="images/about-studio.webp" alt="Illustration of the sunlit B studio desk with a monitor, keyboard, headphones and speaker." width="1400" height="1000" loading="lazy" decoding="async">
+      </div>
+      <div>
+        <span class="quote-band__mark" aria-hidden="true">&ldquo;</span>
+        <h2 class="sr-only" id="quote-title">What customers say</h2>
+        <blockquote>I stopped researching headphones for three weeks and just used these. That is the highest compliment I can give a store.</blockquote>
+        <figcaption>
+          <span class="quote-band__avatar" aria-hidden="true">MC</span>
+          <span><strong>Mira Chen</strong>Product designer, Austin &middot; Halo One owner</span>
+        </figcaption>
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--tight" aria-labelledby="home-cta-title">
+  <div class="container">
+    <div class="cta-band">
+      <div class="cta-band__copy">
+        <p class="eyebrow cta-band__eyebrow">Still deciding?</p>
+        <h2 id="home-cta-title">Not sure what belongs on your desk?</h2>
+        <p>Tell us how you work and what you listen to. A real person will reply with two or three honest options — even if the answer is &ldquo;you don't need anything&rdquo;.</p>
+      </div>
+      <div class="cta-band__actions">
+        <a class="btn btn--ink btn--large" href="support.html#contact">Talk to a human</a>
+        <a class="btn btn--ghost btn--large" href="support.html#faq">Read the FAQs</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <a class="brand" href="index.html" aria-label="B — home">
+          <span aria-hidden="true">B</span>
+        </a>
+        <p>Considered electronics for louder living. We test every product for 30 nights, stock spare parts and publish specs we would want to read.</p>
+      </div>
+
+      <div class="footer__col">
+        <h2>Explore</h2>
+        <ul class="footer__list">
+          <li><a href="index.html" data-nav="home" aria-current="page">Home</a></li>
+          <li><a href="shop.html" data-nav="shop">Shop all</a></li>
+          <li><a href="product.html" data-nav="halo-one">Halo One</a></li>
+          <li><a href="about.html" data-nav="about">About</a></li>
+          <li><a href="support.html" data-nav="support">Support</a></li>
+          <li><a href="cart.html" data-nav="cart">Your bag</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h2>Help</h2>
+        <ul class="footer__list">
+          <li><a href="support.html#faq">FAQs</a></li>
+          <li><a href="support.html#contact">Contact us</a></li>
+          <li><a href="support.html#policies">Shipping &amp; returns</a></li>
+          <li><a href="support.html#policies">Warranty &amp; repairs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--visit">
+        <h2>Visit</h2>
+        <address class="footer__address">
+          <strong>B Studio</strong>
+          <span>14 Foundry Lane</span>
+          <span>Portland, OR 97209</span>
+          <span>Mon–Fri, 9am–5pm PT</span>
+        </address>
+        <div class="footer__contact">
+          <a href="mailto:hello@b.supply">hello@b.supply</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span data-year>2026</span> B Electronics. A demonstration storefront.</p>
+      <p>Built with vanilla HTML, CSS &amp; JavaScript. No trackers, no frameworks.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast-region" id="toast-region" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/products.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <script src="js/home.js" defer></script>
+</body>
+</html>

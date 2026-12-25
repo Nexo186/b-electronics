@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="Illustration of Halo One over-ear headphones in charcoal with persimmon-orange ear cushions.">
+  <defs>
+  <filter id="sh" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="24" stdDeviation="20" flood-color="#13211d" flood-opacity="0.26"/>
+  </filter>
+  <filter id="shs" x="-30%" y="-30%" width="160%" height="180%">
+    <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#13211d" flood-opacity="0.22"/>
+  </filter><linearGradient id="cupL" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" stop-color="#22362f"/><stop offset="1" stop-color="#13211d"/>
+   </linearGradient>
+   <linearGradient id="cushion" x1="0" y1="0" x2="1" y2="1">
+     <stop offset="0" stop-color="#ff7c5e"/><stop offset="1" stop-color="#ff5a36"/>
+   </linearGradient>
+   <linearGradient id="band" x1="0" y1="0" x2="1" y2="0">
+     <stop offset="0" stop-color="#13211d"/><stop offset="0.5" stop-color="#22362f"/><stop offset="1" stop-color="#13211d"/>
+   </linearGradient>
+  </defs>
+  <rect width="1000" height="1000" fill="#e9e2d4"/>
+  <circle cx="500" cy="505" r="372" fill="#f4efe5"/>
+  <circle cx="500" cy="505" r="420" fill="none" stroke="#13211d" stroke-opacity="0.09" stroke-width="2"/>
+  <circle cx="500" cy="505" r="448" fill="none" stroke="#13211d" stroke-opacity="0.05" stroke-width="2" stroke-dasharray="4 14"/>
+  <circle cx="500" cy="505" r="330" fill="#ff5a36" fill-opacity="0.1"/>
+  <g fill="none" stroke="#13211d" stroke-opacity="0.3" stroke-width="3" stroke-linecap="round">
+    <path d="M92 120h26M105 107v26"/>
+    <path d="M882 120h26M895 107v26"/>
+    <path d="M92 880h26M105 867v26"/>
+    <path d="M882 880h26M895 867v26"/>
+  </g>
+  <circle cx="640" cy="150" r="10" fill="#ff5a36"/>
+  <circle cx="360" cy="860" r="6" fill="#13211d" fill-opacity="0.45"/>
+  <circle cx="500" cy="500" r="290" fill="none" stroke="#ff5a36" stroke-opacity="0.5" stroke-width="3" stroke-dasharray="2 16" stroke-linecap="round"/>
+  <ellipse cx="500" cy="828" rx="250" ry="24" fill="#13211d" fill-opacity="0.12"/>
+  
+  <g filter="url(#sh)">
+    <!-- headband -->
+    <path d="M292 560C292 268 708 268 708 560" fill="none" stroke="url(#band)" stroke-width="72" stroke-linecap="round"/>
+    <path d="M318 560C318 300 682 300 682 560" fill="none" stroke="#f4efe5" stroke-opacity="0.16" stroke-width="22" stroke-linecap="round"/>
+    <path d="M380 380C430 330 570 330 620 380" fill="none" stroke="#13211d" stroke-width="34" stroke-linecap="round"/>
+    <path d="M380 380C430 330 570 330 620 380" fill="none" stroke="#ff5a36" stroke-width="8" stroke-linecap="round" stroke-opacity="0.85"/>
+    <!-- left ear cup -->
+    <rect x="222" y="498" width="158" height="268" rx="74" fill="url(#cupL)"/>
+    <rect x="246" y="524" width="34" height="216" rx="17" fill="#fbf8f2" fill-opacity="0.09"/>
+    <rect x="284" y="512" width="112" height="240" rx="54" fill="url(#cushion)"/>
+    <rect x="306" y="538" width="68" height="188" rx="34" fill="#0c1613" fill-opacity="0.88"/>
+    <rect x="322" y="560" width="36" height="144" rx="18" fill="#22362f" fill-opacity="0.85"/>
+    <!-- right ear cup -->
+    <rect x="620" y="498" width="158" height="268" rx="74" fill="url(#cupL)"/>
+    <rect x="720" y="524" width="34" height="216" rx="17" fill="#fbf8f2" fill-opacity="0.09"/>
+    <rect x="604" y="512" width="112" height="240" rx="54" fill="url(#cushion)"/>
+    <rect x="626" y="538" width="68" height="188" rx="34" fill="#0c1613" fill-opacity="0.88"/>
+    <rect x="642" y="560" width="36" height="144" rx="18" fill="#22362f" fill-opacity="0.85"/>
+    <!-- yokes -->
+    <rect x="279" y="462" width="44" height="62" rx="18" fill="#13211d"/>
+    <rect x="677" y="462" width="44" height="62" rx="18" fill="#13211d"/>
+    <circle cx="301" cy="480" r="7" fill="#ff5a36"/>
+    <circle cx="699" cy="480" r="7" fill="#ff5a36"/>
+    <!-- status light + detail -->
+    <circle cx="301" cy="706" r="7" fill="#ff5a36"/>
+    <path d="M668 600h14M668 620h14M668 640h14" stroke="#fbf8f2" stroke-opacity="0.35" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
