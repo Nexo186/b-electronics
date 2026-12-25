@@ -4,7 +4,7 @@
 
 The site is a complete, hand-written static storefront — no frameworks, no build step, no third-party scripts or trackers. Everything runs in the browser.
 
-> **Status:** the storefront is finished and runs locally. It has **not been pushed to GitHub or published yet** — see [Publishing](#publishing-to-github-pages). All product and brand imagery is currently on-brand placeholder art (see [Swapping in real photos](#swapping-in-real-photos)).
+> **Status:** live at **[nexo186.github.io/b-electronics](https://nexo186.github.io/b-electronics/)**, with public source at **[github.com/Nexo186/b-electronics](https://github.com/Nexo186/b-electronics)**. All imagery is original on-brand placeholder art (see [Swapping in real photos](#swapping-in-real-photos)); the contact form and checkout are front-end demos.
 
 ---
 
@@ -119,7 +119,7 @@ The SVGs in `images/source/` are the editable originals. `images/*.webp` were ex
 
 ## Swapping in real photos
 
-The placeholder illustrations are the only thing standing between this build and a finished shop. Replacing them needs **no code changes** as long as the filenames stay the same; ideally keep the aspect ratios too.
+The site ships with original placeholder illustrations and needs nothing else to go live. If you ever want to swap in real photos, replacing them needs **no code changes** as long as the filenames stay the same; ideally keep the aspect ratios too.
 
 | File (`images/`) | Replaces | Current size | Suggested photo size |
 | --- | --- | --- | --- |
@@ -156,27 +156,23 @@ This is a front-end demonstration storefront, not a working shop:
 - Product names, prices, ratings, review counts, the Portland address, `hello@b.supply` and the "B Studio" story are fictional content written for this demo.
 - No analytics, cookies, external fonts, CDNs or third-party requests are used. The only outbound links are `mailto:` email links.
 
-## Publishing to GitHub Pages
+## Deployment
 
-The site uses only relative paths, so it works from a GitHub Pages project URL such as `https://<username>.github.io/b-electronics/` without configuration.
+- **Live site:** https://nexo186.github.io/b-electronics/
+- **Repository:** https://github.com/Nexo186/b-electronics (public, `main` branch)
+- **Hosting:** GitHub Pages is configured to deploy from the `main` branch / repository root. Every push to `main` republishes the site automatically in roughly 30–60 seconds; no build step, workflow or configuration is needed.
+- **Updating the live site:**
 
-```bash
-cd b-electronics
-git init -b main
-git add .
-git commit -m "Build B electronics storefront"
+  ```bash
+  git add -A
+  git commit -m "Describe the change"
+  git push
+  ```
 
-# With the GitHub CLI installed and signed in:
-gh repo create b-electronics --public --source=. --remote=origin --push
+- **Pages settings (if they ever need re-applying):** **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**.
+- The site uses only relative paths, so the project-page subpath works out of the box. The same folder can also be hosted on any static host or previewed locally with `node serve.mjs`.
 
-# …or create an empty public repo on github.com first, then:
-git remote add origin https://github.com/<username>/b-electronics.git
-git push -u origin main
-```
-
-Then on GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / `(root)` → Save**. The live URL appears at the top of that page after a minute or two. Once it is live, add the URL and repo link at the top of this README.
-
-Before publishing real photos, confirm they are yours to use and compressed to the sizes above.
+Before adding real photos, confirm they are yours to use and compressed to the sizes above.
 
 ## Credits
 
